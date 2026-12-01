@@ -9,10 +9,6 @@
         "destination": "Joinville-le-Pont - RER"
       },
       {
-        "time": "08:17",
-        "destination": "Joinville-le-Pont - RER"
-      },
-      {
         "time": "10:17",
         "destination": "Joinville-le-Pont - RER"
       },
@@ -393,6 +389,10 @@
         "destination": "Gare de Lyon"
       },
       {
+        "time": "08:17",
+        "destination": "Joinville-le-Pont - RER"
+      },
+      {
         "time": "13:56",
         "destination": "Gare de Lyon"
       },
@@ -485,35 +485,7 @@
         "destination": "Gare de Lyon"
       },
       {
-        "time": "00:33",
-        "destination": "Gare de Lyon"
-      },
-      {
-        "time": "00:08",
-        "destination": "Gare de Lyon"
-      },
-      {
-        "time": "00:49",
-        "destination": "Joinville-le-Pont - RER"
-      },
-      {
-        "time": "00:24",
-        "destination": "Joinville-le-Pont - RER"
-      },
-      {
-        "time": "01:39",
-        "destination": "Joinville-le-Pont - RER"
-      },
-      {
-        "time": "01:14",
-        "destination": "Joinville-le-Pont - RER"
-      },
-      {
         "time": "06:27",
-        "destination": "Joinville-le-Pont - RER"
-      },
-      {
-        "time": "08:21",
         "destination": "Joinville-le-Pont - RER"
       },
       {
@@ -897,6 +869,10 @@
         "destination": "Gare de Lyon"
       },
       {
+        "time": "08:21",
+        "destination": "Joinville-le-Pont - RER"
+      },
+      {
         "time": "13:54",
         "destination": "Gare de Lyon"
       },
@@ -987,30 +963,6 @@
       {
         "time": "22:28",
         "destination": "Gare de Lyon"
-      },
-      {
-        "time": "00:31",
-        "destination": "Gare de Lyon"
-      },
-      {
-        "time": "00:06",
-        "destination": "Gare de Lyon"
-      },
-      {
-        "time": "00:52",
-        "destination": "Joinville-le-Pont - RER"
-      },
-      {
-        "time": "00:27",
-        "destination": "Joinville-le-Pont - RER"
-      },
-      {
-        "time": "01:42",
-        "destination": "Joinville-le-Pont - RER"
-      },
-      {
-        "time": "01:17",
-        "destination": "Joinville-le-Pont - RER"
       }
     ],
     "gares_par_destination": {
@@ -1772,5 +1724,5 @@
       ]
     }
   },
-  "lastFetch": 1796050334
+  "lastFetch": 1796163150
 }

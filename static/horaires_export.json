@@ -981,9 +981,9 @@
         "Gare de Bercy",
         "Ministère de l'Economie et des Finances",
         "Dugommier",
-        "Porte de Reuilly",
         "Gare de Lyon",
         "Charenton - Wattignies",
+        "Porte de Reuilly",
         "Gravelle - Reuilly",
         "Gravelle - Liberté",
         "Gravelle - Jaurès"
@@ -994,5 +994,5 @@
     "horaires": [],
     "gares_par_destination": {}
   },
-  "lastFetch": 1796929731
+  "lastFetch": 1797020691
 }
